@@ -1,0 +1,8 @@
+print("!Hola, mundo!")
+print('Esto tambien funciona')
+print("Python", "es", "genial")
+print("Python", "esta", "basado", sep = "-")
+print("Esto se imprime", end = " ")
+print("en una linea")
+print("Esto se imprime", end = "!")
+print("en una linea") 
