@@ -51,3 +51,5 @@ lista1 += [12, 13, 14]
 
 # Recuperar la logitud de una lsita 
 print("La longitud de la lista es:", len(lista1))
+
+

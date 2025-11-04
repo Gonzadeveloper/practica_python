@@ -43,3 +43,14 @@ for idx, animal in enumerate(animales):
     if animal == "loro":
         continue
     print(animal)
+
+# Comprension de listas (list comprehension)
+animales = ["perro", "gato", "raton", "loro", "pez", "canario"]
+animales_mayusuclas = [animal.upper() for animal in animales]
+print(animales_mayusuclas)
+
+# Muestra los números pares de una lista 
+pares = [num for num in [1, 2, 3, 4, 5, 6] if num % 2 == 0]
+print(pares)
+
+

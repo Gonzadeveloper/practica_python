@@ -23,5 +23,21 @@ for num in range(0, 10, 2):
 for num in range(-5, 0, -1):
     print(num)
 
-for num in range(0, 1000000000):
+for num in range(0, 100):
     print(num)
+
+# convertir range a list, 
+# evitarlo pero en caso de ser necesario esta es la manera
+
+nums = range(10)
+list_of_nums = list(nums)
+print(type(list_of_nums))
+
+# seria para hacerlo cinco veces
+contador = 0
+while contador < 5:
+    print("hacer cinco veces algo")
+    contador += 1
+
+for _ in range(5):
+    print("hacer cinco veces algo ")
